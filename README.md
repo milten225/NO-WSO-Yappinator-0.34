@@ -1,4 +1,9 @@
-﻿# WSO Yappinator
+# NO-WSO-Yappinator (0.35.2 Update)
+
+Maintained fork of the original [NO-WSO-Yappinator](https://github.com) by **nikkorap**.  
+Updated for Nuclear Option **0.35.2** by **milten225**.
+
+ # WSO Yappinator
 
 Get a variety of characters to yap at you while you fly!
 
